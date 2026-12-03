@@ -49,7 +49,7 @@ export default function ViewPage() {
 
   return ( 
   <> 
-  <div className="text-xl fout-bold">Halaman Tampil Data Barang</div>
+  <div className="text-xl fout-bold">Halaman Tampil Barang</div>
 
   {/* buat tombol untuk data baru */}
 
